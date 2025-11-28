@@ -1,6 +1,6 @@
 # Análise de Complexidade e Performance
 
-Aqui analiso a complexidade algorítmica e performance de cada parte importante do sistema. Também identifico gargalos e otimizações aplicadas.
+Fiz uma análise da complexidade algorítmica e performance de cada parte que eu considero importante do sistema. Também identifiquei gargalos e otimizações que foram apliccadas aplicadas
 
 ## Tabela de Complexidade
 
